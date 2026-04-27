@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio1</title>
+</head>
+<body>
+    <header>
+        <hgroup>
+            <h1>Toneo de videojuegos</h1>
+            <h2>Torneo de Hollow knight</h2>
+        </hgroup>
+        <nav>
+            <ul>
+                <li><a href="#torneo">Torneo</a></li>
+                <li><a href="#cronograma">Cronograma</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <article id="torneo">
+                <h2>Sobre el torneo</h2>
+                <p>La comunidad de <em>Gamer</em>de Oruro esta de fiesta, por el aniversario del juego Hollow knight ven y demuestra tu habilidad por un premio de <strong> 2500bs en efectivo </strong>el troneo se llevara a cabo en vivo en el majestuoso  <mark>palaciuos de los depiortyes</mark>_</p>
+                <figure>
+                    <img src="img/hollow knight.avif" alt="Imagen del juego del torneo">
+                    <figcaption>Imagen de introducción del juego</figcaption>
+                </figure>
+            </article>
+            <article id="cronograma">
+                <h2>Cronograma de juego </h2>
+                <table border="1">
+                    <caption>Horarios oficiales-Fase de grupos</caption>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Juego</th>
+                            <th>Fase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>24 de febrero</td>
+                            <td>Hollow knight</td>
+                            <td>Llegar al salon de dioses (Eliminatoria)</td> 
+                        </tr>
+                        <tr>
+                            <td>25 de febrero</td>
+                            <td>Hollow knight</td>
+                            <td>Completar el salón de dioses (Eliminatoria)</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="text-align: center;"><strong>20 de Febrero-GRAN FINAL PRESENCIAL</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+            <article id="inscripcion">
+                <h2>REgistro de jugadores</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Datos de los jugadores</legend>
+                        <label for="jugador">Nombre del jugador</label>
+                        <input type="text" id="jugador" name="jugador" required> <br><br>
+                        <label for="correo">Email del jugador</label>
+                        <input type="email" id="correo" name="correo"required> <br><br>
+                        <label for="colegio">Colegio</label>
+                        <select name="colegio" id="colegio">
+                            <option value="socavon">U.E. Nuestra Señora del Socavon 2</option>
+                            <option value="bolivar">U.E Simón Bolivar</option>
+                            <option value="magdalena">U.E Magdalena Postel</option>
+                        </select> <br><br>
+                        <p>Selecciona la categoria del juego</p>
+                        <input type="radio" id="hollow knight" name="juego" value="hollow knight" required>
+                        <label for="hollow knight">Hollow Knight (PC)</label> <br>
+                        <input type="radio" id="hollow knight" name="juego" value="hollow knight"required>
+                        <label for="hollow knight">Hollow Knight (Salón de dioses en PC)</label> <br><br>
+                        <input type="checkbox" id="reglas " name="reglas" required>
+                        <label for="reglas">Declaro que como jugador lei las reglas </label> <br><br> 
+                        <button type="submit">FInalizar inscripción</button>
+                    </fieldset>
+                </form>
+            </article>
+        </section>
+        <aside>
+            <h2>Premios oficiales</h2>
+            <ol>
+                <li> 2500bs + Trofeo y Perifericos Gamer</li>
+                <li> 2000bs + Medalla y Teclado Gamer</li>
+                <li> 1000bs + Medalla de Boncre y un Mauspad</li>
+            </ol>
+            <p> Auspiciado por <a href="https://www.w3.org" target="_blank">Consorcio W3C</a></p>
+        </aside>
+    </main>
+    <footer>
+        <address>
+            Código desarrollado por: Daniel Gonzalo Velez Salgado 
+            Materia:Sistemas Informaticos - 5to "A" Secundaria
+        </address>
+    </footer>
+    
+</body>
+</html>
